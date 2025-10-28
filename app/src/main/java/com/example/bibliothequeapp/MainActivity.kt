@@ -42,8 +42,8 @@ class MainActivity : AppCompatActivity() {
 
     private fun setupRecyclerView() {
         // Ajouter quelques exemples de livres au démarrage
-        listeLivres.add(Livre("L'Étranger", 150.0, "https://m.media-amazon.com/images/I/71Fe8cl8+ZL._AC_UF1000,1000_QL80_.jpg", true))
-        listeLivres.add(Livre("1984", 180.0, "https://m.media-amazon.com/images/I/71rpaJliKXL._AC_UF1000,1000_QL80_.jpg", false))
+        listeLivres.add(Livre("L'Étranger", 150.0, "https://upload.wikimedia.org/wikipedia/commons/9/97/L%27%C3%89tranger_-_Albert_Camus.jpg", true))
+        listeLivres.add(Livre("1984", 180.0, "https://i.ebayimg.com/images/g/u6wAAOSwwX1hN7xf/s-l400.jpg", false))
 
         adapterLivres = AdapterLivres(listeLivres)
         binding.recyclerViewLivres.adapter = adapterLivres
